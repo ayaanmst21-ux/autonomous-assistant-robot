@@ -4,7 +4,7 @@ An ESP32/ESP8266-based assistant robot inspired by R2-D2. The robot moves autono
 
 ## Demo
 
-> Add a photo or short video of the robot here
+[Watch the demo on YouTube](https://youtube.com/shorts/Foq3Il2XC8Y?feature=share)
 
 ## How It Works
 
