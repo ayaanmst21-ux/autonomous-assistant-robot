@@ -1,0 +1,10 @@
+# .gitignore for autonomous-assistant-robot
+
+# Credentials — NEVER commit these
+config.h
+
+# Arduino build artifacts
+*.elf
+*.hex
+*.bin
+build/
