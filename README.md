@@ -6,6 +6,10 @@ An ESP32/ESP8266-based assistant robot inspired by R2-D2. The robot moves autono
 
 [Watch the demo on YouTube](https://youtube.com/shorts/Foq3Il2XC8Y?feature=share)
 
+Demo of ChatGPT Integration:
+
+https://github.com/user-attachments/assets/c0618418-b310-434c-a4ae-d92b7c571ba2
+
 ## How It Works
 
 The project is split into two independent modules:
