@@ -92,4 +92,4 @@ C++, Arduino framework, ESP8266WiFi, ArduinoJson, OpenAI Chat Completions API, U
 
 ## Authors
 
-Ayaan Salim, Shaheer, Taha
+Ayaan Salim, Shaheer Khan, Taha Hussain
